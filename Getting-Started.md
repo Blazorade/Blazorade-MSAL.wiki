@@ -62,4 +62,4 @@ For details on the options for configuring Blazorade MSAL, see [`BlazoradeMsalOp
 
 ## Using Blazorade MSAL
 
-After you have configured Blazorade MSAL for your application, you can start using it in your code. For details, see the [BlazoradeMsalService](BlazoradeMsalService) class.
+After you have configured Blazorade MSAL for your application, you can start using it in your code. For details, see the [`BlazoradeMsalService`](BlazoradeMsalService) class.
