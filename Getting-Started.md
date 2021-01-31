@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started With Blazorade MSAL
 
 Follow the steps below to start using Blazorade MSAL in your Blazor application. The list below summarizes the steps that are then described in more detail in the chapters below.
 
