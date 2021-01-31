@@ -59,3 +59,7 @@ This code assumes that your application settings file would contain the followin
 ```
 
 For details on the options for configuring Blazorade MSAL, see [`BlazoradeMsalOptions`](BlazoradeMsalOptions).
+
+## Using Blazorade MSAL
+
+After you have configured Blazorade MSAL for your application, you can start using it in your code. For details, see the [BlazoradeMsalService](BlazoradeMsalService) class.
