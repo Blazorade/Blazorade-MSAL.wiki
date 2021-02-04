@@ -43,6 +43,7 @@ public void ConfigureServices(IServiceCollection services)
             o.DefaultScopes = new string[] { "User.Read" };
             o.LogoutUrl = "/loggedout";
             o.InteractiveLoginMode = InteractiveLoginMode.Popup;
+            o.TokenCacheScope = TokenCacheScope.Persistent;
         });
 }
 ```
