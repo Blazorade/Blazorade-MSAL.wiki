@@ -30,8 +30,152 @@ Creates a request from the given parameters.
 
 |Name|Type|Description|
 |----|----|-----------|
-|requestUri|||
-|method|[HttpMethod](https://docs.microsoft.com/dotnet/api/system.net.http.httpmethod)|The method to set on the request.|
+|requestUri|Uri|The URI to send the request to.|
+|method|HttpMethod|The method to set on the request.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreateRequestAsync(string, HttpMethod, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|method|HttpMethod|The method to set on the request.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreateDeleteRequestAsync(Uri, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreateDeleteRequestAsync(string, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreateGetRequestAsync(Uri, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreateGetRequestAsync(string, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePatchRequestAsync(Uri, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePatchRequestAsync(string, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePostRequestAsync(Uri, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePostRequestAsync(string, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePutRequestAsync(Uri, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
+|scopes|string[]|A collection of scopes that the acquired access token must at least have.|
+
+#### Returns
+
+`Task<HttpRequestMessage>`
+
+### CreatePutRequestAsync(string, params string[])
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|requestUri|Uri|The URI to send the request to.|
 |scopes|string[]|A collection of scopes that the acquired access token must at least have.|
 
 #### Returns
