@@ -11,4 +11,4 @@ An options class for creating HTTP request objects using the [`BlazoradeRequestF
 |Method|HttpMethod||
 |LoginHint|string?||
 |FallbackToDefaultLoginHint|bool||
-|Prompt|LoginPrompt?||
+|Prompt|[LoginPrompt?](LoginPrompt)||
