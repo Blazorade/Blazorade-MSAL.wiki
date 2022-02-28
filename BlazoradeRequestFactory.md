@@ -40,6 +40,8 @@ Creates a request from the given parameters.
 
 ### CreateRequestAsync(string, HttpMethod, params string[])
 
+Creates a request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -54,6 +56,8 @@ Creates a request from the given parameters.
 
 ### CreateDeleteRequestAsync(Uri, params string[])
 
+Creates a `DELETE` request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -66,6 +70,8 @@ Creates a request from the given parameters.
 `Task<HttpRequestMessage>`
 
 ### CreateDeleteRequestAsync(string, params string[])
+
+Creates a `DELETE` request from the given parameters.
 
 #### Parameters
 
@@ -80,6 +86,8 @@ Creates a request from the given parameters.
 
 ### CreateGetRequestAsync(Uri, params string[])
 
+Creates a `GET` request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -92,6 +100,8 @@ Creates a request from the given parameters.
 `Task<HttpRequestMessage>`
 
 ### CreateGetRequestAsync(string, params string[])
+
+Creates a `GET` request from the given parameters.
 
 #### Parameters
 
@@ -106,6 +116,8 @@ Creates a request from the given parameters.
 
 ### CreatePatchRequestAsync(Uri, params string[])
 
+Creates a `PATCH` request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -118,6 +130,8 @@ Creates a request from the given parameters.
 `Task<HttpRequestMessage>`
 
 ### CreatePatchRequestAsync(string, params string[])
+
+Creates a `PATCH` request from the given parameters.
 
 #### Parameters
 
@@ -132,6 +146,8 @@ Creates a request from the given parameters.
 
 ### CreatePostRequestAsync(Uri, params string[])
 
+Creates a `POST` request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -144,6 +160,8 @@ Creates a request from the given parameters.
 `Task<HttpRequestMessage>`
 
 ### CreatePostRequestAsync(string, params string[])
+
+Creates a `POST` request from the given parameters.
 
 #### Parameters
 
@@ -158,6 +176,8 @@ Creates a request from the given parameters.
 
 ### CreatePutRequestAsync(Uri, params string[])
 
+Creates a `PUT` request from the given parameters.
+
 #### Parameters
 
 |Name|Type|Description|
@@ -170,6 +190,8 @@ Creates a request from the given parameters.
 `Task<HttpRequestMessage>`
 
 ### CreatePutRequestAsync(string, params string[])
+
+Creates a `PUT` request from the given parameters.
 
 #### Parameters
 
