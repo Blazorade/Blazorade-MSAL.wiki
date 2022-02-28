@@ -7,3 +7,4 @@
     - [AuthenticationResult](AuthenticationResult)
     - [Account](Account)
   - [BlazoradeRequestFactory](BlazoradeRequestFactory)
+    - [CreateRequestOptions](CreateRequestOptions)
