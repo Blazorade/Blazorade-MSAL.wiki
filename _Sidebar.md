@@ -4,5 +4,6 @@
 - [Getting Started](Getting-Started)
 - Reference
   - [BlazoradeMsalService](BlazoradeMsalService)
-  - [AuthenticationResult](AuthenticationResult)
-  - [Account](Account)
+    - [AuthenticationResult](AuthenticationResult)
+    - [Account](Account)
+  - [BlazoradeRequestFactory](BlazoradeRequestFactory)
