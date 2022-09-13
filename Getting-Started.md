@@ -63,7 +63,7 @@ For details on the options for configuring Blazorade MSAL, see [`BlazoradeMsalOp
 
 ## Configure Blazorade MSAL for Azure AD B2C
 
-Starting from version 2.1.1, Blazorade MSAL has added support for easily configure your application to have your users signing in with Azure AD B2C.
+Starting from version 2.2.0, Blazorade MSAL has added support for easily configure your application to have your users signing in with Azure AD B2C.
 
 The configuration is pretty much similar to the one shown above, with some minor differences.
 
