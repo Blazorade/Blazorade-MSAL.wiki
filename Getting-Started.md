@@ -61,6 +61,53 @@ This code assumes that your application settings file would contain the followin
 
 For details on the options for configuring Blazorade MSAL, see [`BlazoradeMsalOptions`](BlazoradeMsalOptions).
 
+## Configure Blazorade MSAL for Azure AD B2C
+
+Starting from version 2.1.1, Blazorade MSAL has added support for easily configure your application to have your users signing in with Azure AD B2C.
+
+The configuration is pretty much similar to the one shown above, with some minor differences.
+
+Let's start with the application settings file.
+
+``` JSON
+{
+    "myAppConfig": {
+        "clientId": "<You application's client ID>",
+        "tenantId": "<B2C tenant name>.onmicrosoft.com",
+        "policyId": "<Signin policy ID>"
+    }
+}
+```
+
+Then in your Startup.cs or Program.cs file, you add the following.
+
+``` C#
+public void ConfigureServices(IServiceCollection services)
+{
+    services
+        .AddRazorPages().Services
+        .AddServerSideBlazor().Services
+        .AddBlazoradeMsal((sp, o) =>
+        {
+            var root = sp.GetService<IConfiguration>();
+            var config = root.GetSection("myAppConfig");
+            o.ClientId = config.GetValue<string>("clientId");
+            o.TenantId = config.GetValue<string>("tenantId");
+            o.EndpointId = config.GetValue<string>("policyId");
+            o.AuthorityType = AuthorityType.AADB2C;
+
+            // The rest of the options shown in the previous example
+            // still apply, but are left our for clarity.
+        });
+}
+```
+
+Now when you run your application and use the [`BlazoradeMsalService`](BlazoradeMsalService) class to acquire tokens, your users will be sent to Azure AD B2C for signing in.
+
 ## Using Blazorade MSAL
 
 After you have configured Blazorade MSAL for your application, you can start using it in your code. For details, see the [`BlazoradeMsalService`](BlazoradeMsalService) class.
+
+## Code Samples
+
+The [Blazorade MSAL repository](https://github.com/Blazorade/Blazorade-MSAL) contains several sample applications that show you how you can use Blazorade MSAL in your application.
